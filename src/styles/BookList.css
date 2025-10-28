@@ -1,0 +1,12 @@
+.book-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.no-books {
+  margin-top: 2rem;
+  font-size: 1.1rem;
+  color: #777;
+}
